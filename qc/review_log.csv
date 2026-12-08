@@ -1,0 +1,22 @@
+image,issue,status,reason,reviewer
+d22_wa05.jpg,Thiếu box person S3 (có skeleton S3 nhưng OMS chỉ có child_seat),fixed,Bản after thêm person S3 age=child; box child_seat S3 chỉnh lại theo ảnh,Hoàng Kim Chi
+d22_wa05.jpg,R_CHILD_REVIEW_FLAG: person S3 child có can_review=false,fixed,Bản after d35243c: person S3 child can_review=true,Hoàng Kim Chi
+d22_wa08.jpg,Hai skeleton cùng seat=S3 trong khi OMS có person S3 và S5,fixed,Skeleton bên phải ảnh đổi seat=S5 khớp box person S5,Hoàng Kim Chi
+d22_wa09.jpg,Skeleton seat=S3 nhưng không có person S3; các điểm nằm trong box person S5,fixed,After 04c82af: skeleton seat=S5 khớp box person S5,Hoàng Kim Chi
+d22_wa09.jpg,Thiếu child_seat trống ở S3,fixed,Bản after thêm child_seat S3,Hoàng Kim Chi
+d22_wa04.jpg,Person S3 trên child_seat gán age=adult,fixed,Người nhỏ ngồi trên ghế trẻ → đổi age=child,Hoàng Kim Chi
+d22_wa08.jpg,Person S3 trên child_seat gán age=adult,fixed,Đổi age=child; person S5 adult đổi belt=fastened vì thấy dây chéo,Hoàng Kim Chi
+d22_wa13.jpg,Person S3 trên child_seat gán age=adult,fixed,Đổi age=child,Hoàng Kim Chi
+d22_wa15.jpg,Person S5 trên child_seat gán age=adult,fixed,Đổi age=child,Hoàng Kim Chi
+d22_wa18.jpg,Person S3 trên child_seat gán age=adult,fixed,Đổi age=child,Hoàng Kim Chi
+d22_wa20.jpg,Person S5 trên child_seat gán age=adult,fixed,Đổi age=child,Hoàng Kim Chi
+d22_wa17.jpg,Person S3 adult ngồi cùng ghế với child_seat S3,fixed,"Nhìn ảnh: trẻ ngồi trong ghế trẻ S3 → after d35243c đổi age=child, can_review=true",Hoàng Kim Chi
+d22_wa01.jpg,Belt để mặc định unknown ở toàn bộ person bản before,fixed,Đặt not_fastened/fastened theo dây nhìn thấy (áp dụng cho 18 person),Hoàng Kim Chi
+d22_wa01.jpg,R_PENDING: person adult bật can_review (12 box adult ở wa01-03 wa08-09 wa11-12 wa14-15 wa17 wa19),fixed,Bản after d35243c: 12 person adult đều can_review=false,Hoàng Kim Chi
+d22_wa05.jpg,"Cờ occluded=0 ở box em bé trong nôi (wa05 S3, wa18 S3) dù bị thành nôi/chăn che một phần",open,"Đã xem cả 20 ảnh: chỉ 2 box này bị che; các box khác occluded=0 là đúng. Cờ occluded không nằm trong thuộc tính được chấm, ghi lại để sửa ở lần export sau",Hoàng Kim Chi
+d22_wa16.jpg,Thiếu box item S3: túi xách có quai trên ghế trái (≈x160–375 y320–530); prelabel gán nhầm thành person adult và bản after đã xóa hẳn,fixed,"After 04c82af: thêm item S3 [157,312,378,535], đối chiếu ảnh khớp túi xách",Hoàng Kim Chi
+d22_wa10.jpg,"Box item S3 (thùng carton) rộng hơn vật: hiện [136,349,429,576], vật ≈[149,372,400,555], IoU ước tính 0,69 < 0,85",fixed,"After 04c82af: box [146,374,403,553] sát mép thùng",Hoàng Kim Chi
+d22_wa10.jpg,"Box item S5 (balo) rộng hơn vật: hiện [573,374,766,530], vật ≈[580,382,760,520], IoU ước tính 0,82 < 0,85",fixed,"After 04c82af: box [575,383,766,530] sát mép balo",Hoàng Kim Chi
+d22_wa08.jpg,"Person S5 adult belt=fastened nhưng không thấy dây chéo vai–hông (áo đỏ, dây đỏ, cột dây bị đầu che)",fixed,"After 04c82af: đổi not_fastened, vùng ngực nhìn rõ và không thấy dây chéo",Hoàng Kim Chi
+d22_wa03.jpg,"Skeleton S3: cả 5 mốc đầu (ID 1–5) outside dù đầu nằm trong khung (thấy tóc, má ở ≈x150–190 y370–395)",fixed,"After 04c82af: tai ID 4 đặt tại (99,375) → có mốc đầu, 7 điểm visible, đạt scope. Tai bị tóc che nên trạng thái occluded hợp hơn visible",Hoàng Kim Chi
+d22_wa05.jpg,Skeleton S3 child: cả 5 mốc đầu outside → không đạt scope (cần ≥1 mốc đầu visible/occluded),confirmed,"Ảnh rất tối, đầu em bé trong nôi không suy được → mốc đầu để outside là đúng guideline; giữ skeleton, ghi lý do không đủ scope trong báo cáo, không xóa box OMS",Hoàng Kim Chi
